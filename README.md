@@ -1,8 +1,7 @@
-live streamlit: https://screenactivityfocustracker-au4bgzwawzcmtpujt4ex3w.streamlit.app/
-
 # Screen Activity Focus Tracker
 
 An interactive Streamlit application that classifies an uploaded screenshot into:
+live streamlit: https://screenactivityfocustracker-au4bgzwawzcmtpujt4ex3w.streamlit.app/
 
 - **Productive**
 - **Media**
